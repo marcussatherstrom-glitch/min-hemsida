@@ -31,3 +31,7 @@ Kör `python3 -m http.server` i mappen och gå till http://localhost:8000.
 - **Affiliate-länkar:** ingen varukorg eller kassa. Knappen "Köp hos [Butik]" i `produkt/index.html` ska peka på din affiliate-länk (byt `[AFFILIATE-LÄNK]`). Länkarna har `rel="sponsored noopener"` och en affiliate-upplysning finns på sidan och i sidfoten.
 - **Formulär:** kontaktformuläret och nyhetsbrevet skickar inget ännu. Koppla ett formulärsystem och ta bort `data-placeholder-form` på `<form>`.
 - **Typsnitt:** laddas från Google Fonts. Av integritetsskäl (GDPR) kan de med fördel hostas lokalt.
+
+## SEO och strukturerad data
+
+Alla sidor har title, description, canonical, Open Graph och JSON-LD (Organization, WebSite, BreadcrumbList, BlogPosting, FAQPage, Product, CollectionPage). `sitemap.xml` och `robots.txt` ligger i roten. Produktsidorna saknar `offers` (pris) tills priserna är ifyllda.
