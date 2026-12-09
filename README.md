@@ -9,7 +9,8 @@ Statisk webbplats för Bastuboden (bastutillbehör). Ren HTML, CSS och JavaScrip
 | `index.html` | Startsida |
 | `eteriska-oljor/index.html` | Kategorisida (mall för alla kategorier) |
 | `produkt/index.html` | Produktsida (mall för alla produkter) |
-| `artikel/index.html` | Bloggartikel med innehållsförteckning |
+| `bastubloggen/index.html` | Bloggens startsida (/bastubloggen/) |
+| `bastubloggen/<artikelnamn>/index.html` | Bloggartikel med innehållsförteckning (/bastubloggen/artikelnamn/) |
 | `om-oss/index.html` | Om oss och kontakt |
 | `css/style.css` | All design. Färger och typsnitt ligger som variabler överst. |
 | `js/main.js` | Meny och filter på mobil |
