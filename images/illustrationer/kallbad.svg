@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" preserveAspectRatio="xMidYMid slice"><rect width="800" height="640" fill="#F2D9A6"/><rect width="800" height="640" fill="#F2D9A6"/><circle cx="560" cy="210" r="70" fill="#F6F1E7"/><circle cx="560" cy="210" r="110" fill="#fff" opacity=".25"/>
+<path d="M0 330 L120 250 L230 320 L360 230 L520 330 L650 260 L800 340 V380 H0Z" fill="#9FB6AA"/>
+<path d="M0 340 L90 300 L200 345 L310 300 L450 350 L600 305 L800 355 V380 H0Z" fill="#2E4A3B"/>
+<rect y="380" width="800" height="260" fill="#CFE0E6"/><rect y="380" width="800" height="14" fill="#F6F1E7" opacity=".8"/>
+<ellipse cx="320" cy="520" rx="110" ry="46" fill="#2B4A58"/><ellipse cx="320" cy="512" rx="96" ry="36" fill="#3F6A7E"/>
+<g stroke="#8B6A3A" stroke-width="12" stroke-linecap="round" fill="none"><path d="M520 470 H760"/><path d="M560 470 V560 M720 470 V560"/></g>
+<g stroke="#B4461F" stroke-width="10" stroke-linecap="round" fill="none"><path d="M180 470 v-80 M214 470 v-80 M180 410 h34 M180 440 h34"/></g>
+<path d="M60 600 h200 M420 590 h160 M600 610 h140" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".6"/></svg>

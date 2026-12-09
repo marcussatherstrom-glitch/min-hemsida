@@ -47,7 +47,7 @@ p{margin:0}
 
 /* Bildplatser – byt <div class="media ph …"> mot <img class="media r-…" src="…" alt="…"> */
 .media{width:100%;background:var(--slot);border-radius:14px;object-fit:cover;display:flex;align-items:center;justify-content:center;padding:8px;font-size:14px;color:var(--muted);text-align:center}
-img.media{display:block;padding:0}
+img.media{display:block;padding:0;height:auto}
 .section-panel .media{background:#E0D5C0}
 .r-1x1{aspect-ratio:1/1}
 .r-4x3{aspect-ratio:4/3}
