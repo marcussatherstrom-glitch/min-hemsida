@@ -8,7 +8,9 @@ Statisk webbplats för Bastuboden (bastutillbehör). Ren HTML, CSS och JavaScrip
 | --- | --- |
 | `index.html` | Startsida |
 | `eteriska-oljor/index.html` | Kategorisida (mall för alla kategorier) |
-| `produkt/index.html` | Produktsida (mall för alla produkter) |
+| `bastumossor/index.html` | Kategorisida för bastumössor |
+| `produkt/<produktnamn>/index.html` | Produktsidor (kopiera en mapp för att lägga till en ny) |
+| `images/produkter/` | Produktbilder |
 | `bastubloggen/index.html` | Bloggens startsida (/bastubloggen/) |
 | `bastubloggen/<artikelnamn>/index.html` | Bloggartikel med innehållsförteckning (/bastubloggen/artikelnamn/) |
 | `om-oss/index.html` | Om oss och kontakt |
