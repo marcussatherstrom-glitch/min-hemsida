@@ -7,16 +7,16 @@ Statisk webbplats för Bastuboden (bastutillbehör). Ren HTML, CSS och JavaScrip
 | Fil | Innehåll |
 | --- | --- |
 | `index.html` | Startsida |
-| `eteriska-oljor.html` | Kategorisida (mall för alla kategorier) |
-| `produkt.html` | Produktsida (mall för alla produkter) |
-| `artikel.html` | Bloggartikel med innehållsförteckning |
-| `om-oss.html` | Om oss och kontakt |
+| `eteriska-oljor/index.html` | Kategorisida (mall för alla kategorier) |
+| `produkt/index.html` | Produktsida (mall för alla produkter) |
+| `artikel/index.html` | Bloggartikel med innehållsförteckning |
+| `om-oss/index.html` | Om oss och kontakt |
 | `css/style.css` | All design. Färger och typsnitt ligger som variabler överst. |
 | `js/main.js` | Meny och filter på mobil |
 
 ## Så provar du sidan lokalt
 
-Öppna `index.html` i webbläsaren, eller kör `python3 -m http.server` i mappen och gå till http://localhost:8000.
+Kör `python3 -m http.server` i mappen och gå till http://localhost:8000.
 
 ## Att fylla i
 
@@ -25,6 +25,6 @@ Statisk webbplats för Bastuboden (bastutillbehör). Ren HTML, CSS och JavaScrip
 
 ## Inte klart ännu
 
-- **Affiliate-länkar:** ingen varukorg eller kassa. Knappen "Köp hos [Butik]" i `produkt.html` ska peka på din affiliate-länk (byt `[AFFILIATE-LÄNK]`). Länkarna har `rel="sponsored noopener"` och en affiliate-upplysning finns på sidan och i sidfoten.
+- **Affiliate-länkar:** ingen varukorg eller kassa. Knappen "Köp hos [Butik]" i `produkt/index.html` ska peka på din affiliate-länk (byt `[AFFILIATE-LÄNK]`). Länkarna har `rel="sponsored noopener"` och en affiliate-upplysning finns på sidan och i sidfoten.
 - **Formulär:** kontaktformuläret och nyhetsbrevet skickar inget ännu. Koppla ett formulärsystem och ta bort `data-placeholder-form` på `<form>`.
 - **Typsnitt:** laddas från Google Fonts. Av integritetsskäl (GDPR) kan de med fördel hostas lokalt.
