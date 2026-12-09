@@ -12,7 +12,7 @@ Statisk webbplats för Bastuboden (bastutillbehör). Ren HTML, CSS och JavaScrip
 | `artikel.html` | Bloggartikel med innehållsförteckning |
 | `om-oss.html` | Om oss och kontakt |
 | `css/style.css` | All design. Färger och typsnitt ligger som variabler överst. |
-| `js/main.js` | Meny, storleksval, antal, filter på mobil |
+| `js/main.js` | Meny och filter på mobil |
 
 ## Så provar du sidan lokalt
 
@@ -25,6 +25,6 @@ Statisk webbplats för Bastuboden (bastutillbehör). Ren HTML, CSS och JavaScrip
 
 ## Inte klart ännu
 
-- **Varukorg och kassa:** kräver en shopplösning (t.ex. Shopify, Snipcart eller liknande). Knappen "Lägg i varukorg" är avstängd tills dess.
+- **Affiliate-länkar:** ingen varukorg eller kassa. Knappen "Köp hos [Butik]" i `produkt.html` ska peka på din affiliate-länk (byt `[AFFILIATE-LÄNK]`). Länkarna har `rel="sponsored noopener"` och en affiliate-upplysning finns på sidan och i sidfoten.
 - **Formulär:** kontaktformuläret och nyhetsbrevet skickar inget ännu. Koppla ett formulärsystem och ta bort `data-placeholder-form` på `<form>`.
 - **Typsnitt:** laddas från Google Fonts. Av integritetsskäl (GDPR) kan de med fördel hostas lokalt.
