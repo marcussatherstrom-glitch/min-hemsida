@@ -331,3 +331,4 @@ img.media{display:block;padding:0;height:auto}
   .footer-bottom{padding-top:20px;font-size:13px}
 }
 .seo-text h3{font-size:22px;line-height:1.25;margin-top:8px}
+.accordion details p{padding-bottom:12px}.accordion .acc-body{padding-bottom:12px}.accordion .acc-body p+p{margin-top:8px}.accordion .acc-body p{line-height:1.7;color:var(--muted);padding-bottom:0}.accordion .acc-body a{text-decoration:underline;text-underline-offset:3px}
