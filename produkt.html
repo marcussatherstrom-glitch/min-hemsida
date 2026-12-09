@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[Produktnamn] – Bastuboden</title>
+<meta name="description" content="[Kort beskrivning av produkten, max ca 155 tecken.]">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Hoppa till innehållet</a>
+<div class="strip">Snabb leverans · Av bastare – för bastare</div>
+<header class="site-header">
+  <a class="logo" href="index.html">Bastuboden</a>
+  <nav class="nav" id="nav" aria-label="Huvudmeny">
+    <a href="eteriska-oljor.html" aria-current="page">Handla</a>
+    <a href="artikel.html">Bastubloggen</a>
+    <a href="om-oss.html">Om Bastuboden</a>
+    <a href="om-oss.html#kontakt">Kontakta oss</a>
+  </nav>
+  <div class="header-actions">
+    <a class="cart" href="#">Varukorg (0)</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Meny</button>
+  </div>
+</header>
+
+<main id="main">
+  <nav class="crumbs" aria-label="Brödsmulor">
+    <ol><li><a href="index.html">Hem</a></li><li><a href="eteriska-oljor.html">Eteriska oljor</a></li><li aria-current="page">[Produktnamn]</li></ol>
+  </nav>
+
+  <div class="product">
+    <div class="gallery">
+      <div class="media ph r-1x1" role="img" aria-label="Plats för produktbild">Huvudbild</div>
+      <div class="thumbs">
+        <div class="media ph r-1x1">Bild 1</div>
+        <div class="media ph r-1x1">Bild 2</div>
+        <div class="media ph r-1x1">Bild 3</div>
+        <div class="media ph r-1x1">Bild 4</div>
+      </div>
+    </div>
+
+    <div class="buy">
+      <div class="buy-head">
+        <a class="eyebrow" href="eteriska-oljor.html">Eteriska oljor</a>
+        <h1>[Produktnamn]</h1>
+        <p class="price">[Pris] kr</p>
+        <p class="tax-note">Inklusive moms. Frakt beräknas i kassan.</p>
+      </div>
+      <p class="buy-desc">[Kort säljande beskrivning av produkten i en eller två meningar.]</p>
+
+      <div class="option">
+        <span class="field-label" id="size-label">Storlek</span>
+        <div class="pills" role="group" aria-labelledby="size-label" data-pills>
+          <button class="pill" type="button" aria-pressed="true">[Storlek 1]</button>
+          <button class="pill" type="button" aria-pressed="false">[Storlek 2]</button>
+          <button class="pill" type="button" aria-pressed="false">[Storlek 3]</button>
+        </div>
+      </div>
+
+      <div class="buy-row">
+        <div class="qty" data-qty role="group" aria-label="Antal">
+          <button type="button" data-qty-minus aria-label="Minska antal">−</button>
+          <output aria-live="polite">1</output>
+          <button type="button" data-qty-plus aria-label="Öka antal">+</button>
+        </div>
+        <button class="btn btn-primary" type="button" disabled title="Varukorgen är inte kopplad ännu">Lägg i varukorg</button>
+      </div>
+
+      <div class="note-box"><strong>Snabb leverans</strong><span>[Skriv leveranstid och fraktvillkor här.]</span></div>
+
+      <div class="accordion">
+        <details open data-mobile-closed><summary>Beskrivning</summary><p>[Utförlig produktbeskrivning.]</p></details>
+        <details><summary>Så använder du den</summary><p>[Instruktioner för användning.]</p></details>
+        <details><summary>Innehåll och information</summary><p>[Ingredienser, mått, material och säkerhetsinformation.]</p></details>
+      </div>
+    </div>
+  </div>
+
+  <section class="section section-panel">
+    <div class="section-head"><h2>Du kanske också gillar</h2></div>
+    <div class="grid grid-products">
+      <a class="card" href="produkt.html"><div class="media ph r-1x1">Bild</div><span class="card-name">[Produktnamn]</span><span class="card-price">[Pris] kr</span></a>
+      <a class="card" href="produkt.html"><div class="media ph r-1x1">Bild</div><span class="card-name">[Produktnamn]</span><span class="card-price">[Pris] kr</span></a>
+      <a class="card" href="produkt.html"><div class="media ph r-1x1">Bild</div><span class="card-name">[Produktnamn]</span><span class="card-price">[Pris] kr</span></a>
+      <a class="card" href="produkt.html"><div class="media ph r-1x1">Bild</div><span class="card-name">[Produktnamn]</span><span class="card-price">[Pris] kr</span></a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-cols">
+    <div class="footer-brand"><a class="logo" href="index.html">Bastuboden</a><p>Av bastare – för bastare. Noga utvalda bastutillbehör med snabb leverans.</p></div>
+    <nav class="footer-col" aria-label="Handla"><h2>Handla</h2><a href="eteriska-oljor.html">Eteriska oljor</a><a href="eteriska-oljor.html">Bastumössor</a><a href="eteriska-oljor.html">Bastustävor &amp; skopor</a><a href="eteriska-oljor.html">Övriga tillbehör</a></nav>
+    <nav class="footer-col" aria-label="Bastuboden"><h2>Bastuboden</h2><a href="om-oss.html">Om Bastuboden</a><a href="artikel.html">Bastubloggen</a><a href="om-oss.html#kontakt">Kontakta oss</a><a href="om-oss.html#kontakt">Vanliga frågor</a></nav>
+  </div>
+  <p class="footer-bottom">© Bastuboden 2026 · Stockholm, Sverige</p>
+</footer>
+</body>
+</html>
