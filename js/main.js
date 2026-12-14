@@ -55,3 +55,6 @@
     });
   });
 })();
+
+// E-postlänk som byggs först i webbläsaren (skyddar mot adressinsamlare)
+document.querySelectorAll('a.mail[data-u]').forEach(function(a){a.href='mailto:'+a.dataset.u+'@'+a.dataset.d;});
