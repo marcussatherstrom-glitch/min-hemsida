@@ -62,10 +62,12 @@ for r in rows:
     vs.sort(key=lambda v: v['price'])
     products.append(dict(r, variants=vs))
 
-page_tpl_src = open('produkt/bastumossa-sauna-boss/index.html', encoding='utf-8').read()
+page_tpl_src = open('index.html', encoding='utf-8').read()
 HEAD_AFTER = '<script>document.documentElement.classList.add'
 top = page_tpl_src[page_tpl_src.index(HEAD_AFTER):page_tpl_src.index('<main id="main">')]
 foot = page_tpl_src[page_tpl_src.index('</main>'):]
+top = re.sub(r' aria-current="page"', '', top)
+top = top.replace('<a href="/eteriska-oljor/">Handla</a>', '<a href="/eteriska-oljor/" aria-current="page">Handla</a>', 1)
 
 SAFETY = ('<p>Blanda alltid oljan med vatten och häll aldrig outspädd olja direkt på stenarna. Börja med ett par droppar i en skopa vatten och kasta lite i taget. '
           'Följ alltid anvisningen på flaskan. Dofter kan irritera känsliga personer, så fråga de andra i bastun först. Förvara oljor oåtkomligt för barn och husdjur. '
@@ -182,6 +184,16 @@ grid = re.search(r'<div class="grid grid-products">(.*?)</div>\s*</div>\s*</div>
 n = len(re.findall(r'<a class="card"', grid.group(1))) if grid else len(products)
 cat = re.sub(r'<p class="muted">\d+ produkter</p>', '<p class="muted">%d produkter</p>' % n, cat, count=1)
 open('eteriska-oljor/index.html', 'w', encoding='utf-8').write(cat)
+
+# startsidan: utvalda produkter
+FEATURED = ['pure-bastupaket', 'pure-eukalyptusolja-eko', 'pure-tallbarrsolja-eko', 'pure-lavendelolja-eko']
+byslug = {p['slug']: p for p in products}
+feat = [byslug[x] for x in FEATURED if x in byslug]
+home = open('index.html', encoding='utf-8').read()
+if '<!--UTVALDA-START-->' in home and feat:
+    hb = '<!--UTVALDA-START-->\n      ' + '\n      '.join(card(p) for p in feat) + '\n      <!--UTVALDA-SLUT-->'
+    home = re.sub(r'<!--UTVALDA-START-->.*?<!--UTVALDA-SLUT-->', lambda m: hb, home, flags=re.S)
+    open('index.html', 'w', encoding='utf-8').write(home)
 
 # länkrapport
 with open('data/lankrapport.csv', 'w', encoding='utf-8-sig', newline='') as f:
