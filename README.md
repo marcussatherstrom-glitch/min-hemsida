@@ -35,3 +35,15 @@ Kör `python3 -m http.server` i mappen och gå till http://localhost:8000.
 ## SEO och strukturerad data
 
 Alla sidor har title, description, canonical, Open Graph och JSON-LD (Organization, WebSite, BreadcrumbList, BlogPosting, FAQPage, Product, CollectionPage). `sitemap.xml` och `robots.txt` ligger i roten. Produktsidorna saknar `offers` (pris) tills priserna är ifyllda.
+
+## Produkter från Svenskt Kosttillskott (Healthwell PURE)
+
+Produkterna på `/eteriska-oljor/` och `/produkt/pure-*/` hämtas från affiliate-feeden i Adtraction.
+
+- `data/produkter.csv` – listan över vilka produkter som visas (en rad per produktsida; `ids` = produkt-id från feeden, flera varianter skrivs `70542|70543`; `aktiv` = ja/nej). Texterna skriver vi själva, utan hälsopåståenden.
+- `tools/sync_products.py` – hämtar feeden, sparar pris, lager, bild och länk i `data/products.json`. Feed-adressen ligger **inte** i repot utan som hemlighet `FEED_URL` (GitHub → Settings → Secrets and variables → Actions).
+- `tools/build_products.py` – bygger produktsidor och produktkort från `data/products.json`. Produkter utan länk, utan lager eller som saknas i feeden visas inte.
+- `data/lankrapport.csv` – alla affiliatelänkar: sida, produkt, variant, pris, lager, `epi`-kod och länk. `epi` = `bb-produkt-<sida>`, så Adtraction visar vilken sida klicket kom från.
+- `.github/workflows/sync-products.yml` – kör synken varje måndag (och på knapptryck under Actions). Därefter måste du klicka **Pull updates** i Plesk.
+
+Lägga till en produkt: ta produkt-id:t ur feeden, lägg en rad i `data/produkter.csv`, kör workflowet.

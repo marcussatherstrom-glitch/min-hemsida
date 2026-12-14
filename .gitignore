@@ -1,0 +1,5 @@
+# Feed-adressen innehåller partner-id och ska aldrig ligga i repot
+.feed_url
+*.local
+.env
+__pycache__/
