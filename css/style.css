@@ -337,6 +337,8 @@ img.media{display:block;padding:0;height:auto}
 main :is(p,li,dd,dt,td,.note-box span) a:not(.btn):not(.card):not(.post):not(.cat-card):not(.eyebrow):not(.tag){text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 main :is(p,li,dd,td,.note-box span) a:not(.btn):not(.card):not(.post):not(.cat-card):hover{text-decoration-thickness:2px}
 
+.footer-bottom a{text-decoration:underline;text-underline-offset:3px}
+
 /* Bastu i Sverige */
 .grid-cities{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
 .city-card{display:flex;flex-direction:column;justify-content:space-between;gap:36px;min-height:168px;padding:24px;border-radius:18px;background:var(--pine);color:var(--bg);transition:transform .15s ease}

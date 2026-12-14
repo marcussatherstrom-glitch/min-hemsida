@@ -133,7 +133,7 @@ def page(p, others):
       <p class="buy-desc">%(ingress)s</p>
 
       %(rows)s
-      <p class="tax-note">Länkarna går till Svenskt Kosttillskott. De är affiliate-länkar: vi kan få en provision om du köper, utan extra kostnad för dig.</p>
+      <p class="tax-note">Länkarna går till Svenskt Kosttillskott. De är <a href="/sa-finansieras-bastuboden/">affiliate-länkar</a>: vi kan få en provision om du köper, utan extra kostnad för dig.</p>
 
       <div class="accordion">
         <details open data-mobile-closed><summary>Beskrivning</summary><div class="acc-body"><p>%(text)s</p></div></details>
