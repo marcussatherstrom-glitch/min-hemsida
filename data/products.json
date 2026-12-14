@@ -6,12 +6,12 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/healthwell_pure_cederolja_eko_69142_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=Healthwell+PURE+Cederolja+EKO%2C+10+ml&cupa_sku=70536&fid=2537&url=https://www.svensktkosttillskott.se/healthwell-pure-cederolja-eko?da=14-672",
    "missing": false,
-   "price": 109,
+   "price": 109.0,
    "size": "10 ml",
-   "title": "PURE Cederolja EKO",
-   "verified": false
+   "title": "Healthwell PURE Cederolja EKO, 10 ml",
+   "verified": true
   },
   "70540": {
    "availability": "in_stock",
@@ -19,12 +19,12 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/healthwell_pure_citronolja_eko_69139_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=Healthwell+PURE+Citronolja+EKO%2C+10+ml&cupa_sku=70540&fid=2537&url=https://www.svensktkosttillskott.se/healthwell-pure-citronolja-eko?da=14-672",
    "missing": false,
-   "price": 109,
+   "price": 109.0,
    "size": "10 ml",
-   "title": "PURE Citronolja EKO",
-   "verified": false
+   "title": "Healthwell PURE Citronolja EKO, 10 ml",
+   "verified": true
   },
   "70541": {
    "availability": "in_stock",
@@ -32,12 +32,12 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/healthwell_pure_citronolja_eko_69138_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=Healthwell+PURE+Citronolja+EKO%2C+33+ml&cupa_sku=70541&fid=2537&url=https://www.svensktkosttillskott.se/healthwell-pure-citronolja-eko?da=14-8115",
    "missing": false,
-   "price": 199,
+   "price": 199.0,
    "size": "33 ml",
-   "title": "PURE Citronolja EKO",
-   "verified": false
+   "title": "Healthwell PURE Citronolja EKO, 33 ml",
+   "verified": true
   },
   "70542": {
    "availability": "in_stock",
@@ -45,12 +45,12 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/healthwell_pure_eukalyptusolja_eko_69144_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=Healthwell+PURE+Eukalyptusolja+EKO%2C+10+ml&cupa_sku=70542&fid=2537&url=https://www.svensktkosttillskott.se/healthwell-pure-eukalyptusolja-eko?da=14-672",
    "missing": false,
-   "price": 109,
+   "price": 109.0,
    "size": "10 ml",
-   "title": "PURE Eukalyptusolja EKO",
-   "verified": false
+   "title": "Healthwell PURE Eukalyptusolja EKO, 10 ml",
+   "verified": true
   },
   "70543": {
    "availability": "in_stock",
@@ -58,12 +58,12 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/pure_eukalyptusolja_eko_43089_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=Healthwell+PURE+Eukalyptusolja+EKO%2C+33+ml&cupa_sku=70543&fid=2537&url=https://www.svensktkosttillskott.se/healthwell-pure-eukalyptusolja-eko?da=14-8115",
    "missing": false,
-   "price": 179,
+   "price": 179.0,
    "size": "33 ml",
-   "title": "PURE Eukalyptusolja EKO",
-   "verified": false
+   "title": "Healthwell PURE Eukalyptusolja EKO, 33 ml",
+   "verified": true
   },
   "70544": {
    "availability": "in_stock",
@@ -71,12 +71,12 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/healthwell_pure_lavendelolja_eko_69141_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=Healthwell+PURE+Lavendelolja+EKO%2C+10+ml&cupa_sku=70544&fid=2537&url=https://www.svensktkosttillskott.se/healthwell-pure-lavendelolja-eko?da=14-672",
    "missing": false,
-   "price": 119,
+   "price": 119.0,
    "size": "10 ml",
-   "title": "PURE Lavendelolja EKO",
-   "verified": false
+   "title": "Healthwell PURE Lavendelolja EKO, 10 ml",
+   "verified": true
   },
   "70545": {
    "availability": "in_stock",
@@ -84,12 +84,12 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/healthwell_pure_lavendelolja_eko_69140_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=Healthwell+PURE+Lavendelolja+EKO%2C+33+ml&cupa_sku=70545&fid=2537&url=https://www.svensktkosttillskott.se/healthwell-pure-lavendelolja-eko?da=14-8115",
    "missing": false,
-   "price": 189,
+   "price": 189.0,
    "size": "33 ml",
-   "title": "PURE Lavendelolja EKO",
-   "verified": false
+   "title": "Healthwell PURE Lavendelolja EKO, 33 ml",
+   "verified": true
   },
   "70546": {
    "availability": "in_stock",
@@ -97,12 +97,12 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/healthwell_pure_pepparmyntsolja_eko_69146_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=Healthwell+PURE+Pepparmyntsolja+EKO%2C+10+ml&cupa_sku=70546&fid=2537&url=https://www.svensktkosttillskott.se/healthwell-pure-pepparmyntsolja-eko?da=14-672",
    "missing": false,
-   "price": 119,
+   "price": 119.0,
    "size": "10 ml",
-   "title": "PURE Pepparmyntsolja EKO",
-   "verified": false
+   "title": "Healthwell PURE Pepparmyntsolja EKO, 10 ml",
+   "verified": true
   },
   "70547": {
    "availability": "in_stock",
@@ -110,12 +110,12 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/pure_pepparmyntsolja_eko_43085_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=Healthwell+PURE+Pepparmyntsolja+EKO%2C+33+ml&cupa_sku=70547&fid=2537&url=https://www.svensktkosttillskott.se/healthwell-pure-pepparmyntsolja-eko?da=14-8115",
    "missing": false,
-   "price": 199,
+   "price": 199.0,
    "size": "33 ml",
-   "title": "PURE Pepparmyntsolja EKO",
-   "verified": false
+   "title": "Healthwell PURE Pepparmyntsolja EKO, 33 ml",
+   "verified": true
   },
   "70548": {
    "availability": "in_stock",
@@ -123,12 +123,12 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/healthwell_pure_rosmarinolja_eko_69137_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=Healthwell+PURE+Rosmarinolja+EKO%2C+10+ml&cupa_sku=70548&fid=2537&url=https://www.svensktkosttillskott.se/healthwell-pure-rosmarinolja-eko?da=14-672",
    "missing": false,
-   "price": 119,
+   "price": 119.0,
    "size": "10 ml",
-   "title": "PURE Rosmarinolja EKO",
-   "verified": false
+   "title": "Healthwell PURE Rosmarinolja EKO, 10 ml",
+   "verified": true
   },
   "70549": {
    "availability": "in_stock",
@@ -136,12 +136,12 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/healthwell_pure_rosmarinolja_eko_69136_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=Healthwell+PURE+Rosmarinolja+EKO%2C+33+ml&cupa_sku=70549&fid=2537&url=https://www.svensktkosttillskott.se/healthwell-pure-rosmarinolja-eko?da=14-8115",
    "missing": false,
-   "price": 189,
+   "price": 189.0,
    "size": "33 ml",
-   "title": "PURE Rosmarinolja EKO",
-   "verified": false
+   "title": "Healthwell PURE Rosmarinolja EKO, 33 ml",
+   "verified": true
   },
   "70599": {
    "availability": "in_stock",
@@ -149,12 +149,12 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/pure_rodcederolja_eko_43078_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=Healthwell+PURE+R%C3%B6dcederolja+EKO%2C+10+ml&cupa_sku=70599&fid=2537&url=https://www.svensktkosttillskott.se/healthwell-pure-rodcederolja-eko?da=14-672",
    "missing": false,
-   "price": 119,
+   "price": 119.0,
    "size": "10 ml",
-   "title": "PURE Rödcederolja EKO",
-   "verified": false
+   "title": "Healthwell PURE Rödcederolja EKO, 10 ml",
+   "verified": true
   },
   "76186": {
    "availability": "in_stock",
@@ -162,12 +162,12 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/pure_tallbarrsolja_eko_45219_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=Healthwell+PURE+Tallbarrsolja+EKO%2C+10+ml&cupa_sku=76186&fid=2537&url=https://www.svensktkosttillskott.se/healthwell-pure-tallbarrsolja-eko?da=14-672",
    "missing": false,
-   "price": 105,
+   "price": 105.0,
    "size": "10 ml",
-   "title": "PURE Tallbarrsolja EKO",
-   "verified": false
+   "title": "Healthwell PURE Tallbarrsolja EKO, 10 ml",
+   "verified": true
   },
   "76187": {
    "availability": "in_stock",
@@ -175,12 +175,12 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/pure_tallbarrsolja_eko_45218_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=Healthwell+PURE+Tallbarrsolja+EKO%2C+33+ml&cupa_sku=76187&fid=2537&url=https://www.svensktkosttillskott.se/healthwell-pure-tallbarrsolja-eko?da=14-8115",
    "missing": false,
-   "price": 199,
+   "price": 199.0,
    "size": "33 ml",
-   "title": "PURE Tallbarrsolja EKO",
-   "verified": false
+   "title": "Healthwell PURE Tallbarrsolja EKO, 33 ml",
+   "verified": true
   },
   "76188": {
    "availability": "in_stock",
@@ -188,12 +188,12 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/pure_apelsinolja_eko_45215_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=Healthwell+PURE+Apelsinolja+EKO%2C+10+ml&cupa_sku=76188&fid=2537&url=https://www.svensktkosttillskott.se/healthwell-pure-apelsinolja-eko?da=14-672",
    "missing": false,
-   "price": 109,
+   "price": 109.0,
    "size": "10 ml",
-   "title": "PURE Apelsinolja EKO",
-   "verified": false
+   "title": "Healthwell PURE Apelsinolja EKO, 10 ml",
+   "verified": true
   },
   "81074": {
    "availability": "in_stock",
@@ -201,12 +201,12 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/pure_mandarinolja_eko_50516_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=Healthwell+PURE+Mandarinolja+EKO%2C+10+ml&cupa_sku=81074&fid=2537&url=https://www.svensktkosttillskott.se/healthwell-pure-mandarinolja-eko?da=14-672",
    "missing": false,
-   "price": 119,
+   "price": 119.0,
    "size": "10 ml",
-   "title": "PURE Mandarinolja EKO",
-   "verified": false
+   "title": "Healthwell PURE Mandarinolja EKO, 10 ml",
+   "verified": true
   },
   "81075": {
    "availability": "in_stock",
@@ -214,12 +214,12 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/pure_gronmyntaolja_eko_50522_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=Healthwell+PURE+Gr%C3%B6nmyntaolja+EKO%2C+10+ml&cupa_sku=81075&fid=2537&url=https://www.svensktkosttillskott.se/healthwell-pure-gronmyntaolja-eko?da=14-672",
    "missing": false,
-   "price": 109,
+   "price": 109.0,
    "size": "10 ml",
-   "title": "PURE Grönmyntaolja EKO",
-   "verified": false
+   "title": "Healthwell PURE Grönmyntaolja EKO, 10 ml",
+   "verified": true
   },
   "81077": {
    "availability": "in_stock",
@@ -227,12 +227,12 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/pure_grapefruktolja_eko_50512_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=Healthwell+PURE+Grapefruktolja+EKO%2C+10+ml&cupa_sku=81077&fid=2537&url=https://www.svensktkosttillskott.se/healthwell-pure-grapefruktolja-eko?da=14-672",
    "missing": false,
-   "price": 119,
+   "price": 119.0,
    "size": "10 ml",
-   "title": "PURE Grapefruktolja EKO",
-   "verified": false
+   "title": "Healthwell PURE Grapefruktolja EKO, 10 ml",
+   "verified": true
   },
   "83786": {
    "availability": "in_stock",
@@ -240,12 +240,12 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/pure_enbarsolja_53399_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=Healthwell+PURE+Enb%C3%A4rsolja+EKO%2C+10+ml&cupa_sku=83786&fid=2537&url=https://www.svensktkosttillskott.se/healthwell-pure-enbarsolja-eko?da=14-672",
    "missing": false,
-   "price": 149,
+   "price": 149.0,
    "size": "10 ml",
-   "title": "PURE Enbärsolja EKO",
-   "verified": false
+   "title": "Healthwell PURE Enbärsolja EKO, 10 ml",
+   "verified": true
   },
   "85985": {
    "availability": "in_stock",
@@ -253,12 +253,12 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/pure_bastupaket_55091_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=PURE+Bastupaket%2C+Paket&cupa_sku=85985&fid=2537&url=https://www.svensktkosttillskott.se/pure-bastupaket?da=17-211",
    "missing": false,
-   "price": 299,
+   "price": 299.0,
    "size": "",
    "title": "PURE Bastupaket, Paket",
-   "verified": false
+   "verified": true
   },
   "93290": {
    "availability": "in_stock",
@@ -266,12 +266,12 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/healthwell_pure_calm_69058_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=Healthwell+PURE+Calm+EKO%2C+10+ml&cupa_sku=93290&fid=2537&url=https://www.svensktkosttillskott.se/healthwell-pure-calm-eko?da=14-672",
    "missing": false,
-   "price": 159,
+   "price": 159.0,
    "size": "10 ml",
-   "title": "PURE Calm EKO",
-   "verified": false
+   "title": "Healthwell PURE Calm EKO, 10 ml",
+   "verified": true
   },
   "93291": {
    "availability": "in_stock",
@@ -279,12 +279,12 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/healthwell_pure_energize_69060_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=Healthwell+PURE+Energize+EKO%2C+10+ml&cupa_sku=93291&fid=2537&url=https://www.svensktkosttillskott.se/healthwell-pure-energize-eko?da=14-672",
    "missing": false,
-   "price": 159,
+   "price": 159.0,
    "size": "10 ml",
-   "title": "PURE Energize EKO",
-   "verified": false
+   "title": "Healthwell PURE Energize EKO, 10 ml",
+   "verified": true
   },
   "93292": {
    "availability": "in_stock",
@@ -292,12 +292,12 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/healthwell_pure_purify_69061_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=Healthwell+PURE+Purify+EKO%2C+10+ml&cupa_sku=93292&fid=2537&url=https://www.svensktkosttillskott.se/healthwell-pure-purify-eko?da=14-672",
    "missing": false,
-   "price": 159,
+   "price": 159.0,
    "size": "10 ml",
-   "title": "PURE Purify EKO",
-   "verified": false
+   "title": "Healthwell PURE Purify EKO, 10 ml",
+   "verified": true
   },
   "93293": {
    "availability": "in_stock",
@@ -305,14 +305,14 @@
    "currency": "SEK",
    "image": "",
    "image_url": "https://www.svensktkosttillskott.se/bilder/healthwell_pure_defence_69059_600x600.jpg",
-   "link": "",
+   "link": "https://ion.svensktkosttillskott.se/t/t?a=1951492420&as=2043953377&t=2&tk=1&epi=Healthwell+PURE+Defence+EKO%2C+10+ml&cupa_sku=93293&fid=2537&url=https://www.svensktkosttillskott.se/healthwell-pure-defence-eko?da=14-672",
    "missing": false,
-   "price": 159,
+   "price": 159.0,
    "size": "10 ml",
-   "title": "PURE Defence EKO",
-   "verified": false
+   "title": "Healthwell PURE Defence EKO, 10 ml",
+   "verified": true
   }
  },
- "source": "manuell startpunkt (hämtad ur feeden via webbläsare) – ersätts vid första synkningen",
+ "source": "feed",
  "updated": "2026-12-14"
 }
