@@ -343,7 +343,6 @@ img.media{display:block;padding:0;height:auto}
 .city-card.soon{background:transparent;color:var(--muted);border:1.5px dashed var(--field)}
 .city-card.soon:hover{transform:none}
 .city-card.soon .city-name{color:var(--ink)}
-.venue-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
 .facts-box{padding:24px 28px;border-radius:16px;background:var(--panel)}
 .facts-box h2{margin:0 0 12px;font-size:24px}
 .facts{display:grid;grid-template-columns:minmax(90px,max-content) 1fr;gap:10px 24px;margin:0;font-size:17px;line-height:1.5}
@@ -351,6 +350,9 @@ img.media{display:block;padding:0;height:auto}
 .facts dd{margin:0}
 .sources{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px;font-size:16px}
 .sources a{text-decoration:underline;text-underline-offset:3px}
+.visit-box{margin:36px 0 0;padding:26px 28px;background:var(--panel);border-radius:14px;display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.visit-box h2{margin:0;font-size:24px}
+.visit-box p{margin:0}
 .src-note{font-size:15px;color:var(--muted)}
 .lead-wide{max-width:680px}
 @media(max-width:640px){
