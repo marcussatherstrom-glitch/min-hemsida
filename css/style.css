@@ -362,6 +362,19 @@ main :is(p,li,dd,td,.note-box span) a:not(.btn):not(.card):not(.post):not(.cat-c
 .src-note{font-size:15px;color:var(--muted)}
 .lead-wide{max-width:680px}
 .grid-posts:has(> :only-child){grid-template-columns:minmax(0,380px)}
+
+.filters{display:flex;flex-wrap:wrap;gap:18px 32px;padding:20px 24px;border-radius:16px;background:var(--panel);margin:0 0 28px}
+.filters fieldset{border:0;margin:0;padding:0;min-width:0}
+.filters legend{font-weight:600;font-size:15px;margin-bottom:6px;padding:0}
+.filters label{display:inline-flex;align-items:center;gap:6px;margin:0 14px 6px 0;font-size:15.5px;cursor:pointer}
+.filters input{accent-color:var(--pine)}
+.filters select{padding:8px 10px;border-radius:8px;border:1px solid var(--field);background:#fff;font:inherit;font-size:15px}
+.filter-count{font-size:15px;color:var(--muted);margin:0 0 14px}
+.tablewrap{overflow-x:auto;margin:0 0 20px}
+table.cmp{border-collapse:collapse;width:100%;min-width:620px;font-size:15.5px}
+table.cmp th,table.cmp td{border:1px solid var(--field);padding:9px 12px;text-align:left;vertical-align:top}
+table.cmp th{background:var(--panel)}
+.post[hidden]{display:none}
 @media(max-width:640px){
   .city-card{min-height:132px;padding:20px;gap:24px}
   .city-name{font-size:26px}
