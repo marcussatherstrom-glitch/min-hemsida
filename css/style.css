@@ -92,7 +92,7 @@ img.media{display:block;padding:0;height:auto}
 .bf-count{margin:0;font-size:14px;color:var(--muted)}
 .bf-empty{padding:24px 0;color:var(--muted)}
 .post[hidden]{display:none}
-@media(max-width:700px){.bf-chips{flex-wrap:nowrap;overflow-x:auto;margin:0 calc(var(--pad)*-1);padding:0 var(--pad) 6px;scrollbar-width:none}.bf-chips::-webkit-scrollbar{display:none}.bf-chip{flex:0 0 auto}.bf-search input{max-width:none}}
+@media(max-width:700px){.bf-chips{flex-wrap:nowrap;overflow-x:auto;margin:0 -20px;padding:0 20px 6px;scrollbar-width:none}.bf-chips::-webkit-scrollbar{display:none}.bf-chip{flex:0 0 auto}.bf-search input{max-width:none}}
 .card{display:flex;flex-direction:column;gap:8px}
 .card .media{margin-bottom:6px}
 .card-text{display:flex;flex-direction:column;gap:4px}
