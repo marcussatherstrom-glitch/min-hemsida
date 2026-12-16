@@ -202,6 +202,16 @@ for key, cat in CATEGORIES.items():
     active_cats.append(cat['url'])
 
 urls = active_cats + ['/produkt/%s/' % p['slug'] for p in prods]
+# städa sidor som vi byggt tidigare men som inte längre ska finnas
+import shutil
+try:
+    prev = json.load(open('data/aktiva-produktsidor-bs.json'))
+except Exception:
+    prev = []
+gone = [u for u in prev if u.startswith('/produkt/') and u not in urls]
+for u in gone:
+    shutil.rmtree(u.strip('/'), ignore_errors=True)
+    print('Tog bort:', u)
 json.dump(urls, open('data/aktiva-produktsidor-bs.json', 'w'), indent=0)
 
 with open('data/lankrapport-bs.csv', 'w', encoding='utf-8-sig', newline='') as f:
@@ -214,6 +224,8 @@ with open('data/lankrapport-bs.csv', 'w', encoding='utf-8-sig', newline='') as f
 
 # sitemap: lägg till saknade adresser (gen-bygget skriver om hela filen med samma lista)
 sm = open('sitemap.xml', encoding='utf-8').read()
+for u in gone:
+    sm = re.sub(r'\s*<url><loc>%s%s</loc>.*?</url>' % (re.escape(BASE), re.escape(u)), '', sm)
 for u in urls:
     if BASE + u not in sm:
         sm = sm.replace('</urlset>', '  <url><loc>%s%s</loc><lastmod>%s</lastmod></url>\n</urlset>' % (BASE, u, CHECKED))

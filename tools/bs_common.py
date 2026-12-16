@@ -38,11 +38,11 @@ def read_overrides():
 
 def classify(handle, price):
     """(kategori, är_tillbehör) eller (None, False)."""
-    if TENT_RE.match(handle) and not SPARE_RE.search(handle):
+    if re.match(r'^(naver|bjork|lov|stam|kub)-(talt|basic|plus|premium|deluxe)(-|$)', handle):
         return 'bastutalt', False
-    if 'talt' in handle and not SPARE_RE.search(handle):
-        return 'bastutalt', False
-    if ACC_RE.search(handle) and price >= SIZE_EXCLUDE:
+    if 'frost' in handle or 'reserv' in handle:
+        return None, False
+    if re.search(r'kamin|vaska|vaderskydd|golv|stenkorg|kladhangare', handle) and price >= SIZE_EXCLUDE:
         return 'bastutalt', True
     return None, False
 
