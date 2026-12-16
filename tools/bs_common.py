@@ -13,6 +13,7 @@ CATEGORIES = {
     'bastukladder': dict(url='/bastuklader/', name='Bastukläder'),
     'bastutermometrar': dict(url='/bastutermometrar/', name='Bastutermometrar'),
     'eteriska-oljor': dict(url='/eteriska-oljor/', name='Eteriska oljor'),
+    'bastustavor-skopor': dict(url='/bastustavor-skopor/', name='Bastustävor & skopor'),
     'sauna-ice': dict(url='/sauna-ice/', name='Sauna Ice'),
 }
 TENT_RE = re.compile(r'^(naver|bjork|lov|stam|kub)(-|$)')
@@ -110,3 +111,6 @@ def group_products(items):
         prods.append(g)
     prods.sort(key=lambda p: (p['acc'], min(v['price'] for v in p['variants'] if v.get('price')) if p['cat'] == 'bastutalt' else 0, p['name']))
     return prods
+
+# produkter som ska visas i ytterligare en kategori (slug -> kategorinyckel)
+ALSO = {'hink-och-skopa': 'bastustavor-skopor'}

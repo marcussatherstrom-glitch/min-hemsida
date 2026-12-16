@@ -12,7 +12,7 @@ import csv, json, os, re, sys, html, urllib.parse
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
-from bs_common import CATEGORIES, group_products
+from bs_common import CATEGORIES, group_products, ALSO
 
 BASE = 'https://bastuboden.se'
 E = html.escape
@@ -183,7 +183,7 @@ for key, cat in CATEGORIES.items():
     f = cat['url'].strip('/') + '/index.html'
     if not os.path.exists(f):
         continue
-    mine = [p for p in prods if p['cat'] == key]
+    mine = [p for p in prods if p['cat'] == key or ALSO.get(p['slug']) == key]
     if not mine:
         continue
     src = open(f, encoding='utf-8').read()
@@ -236,6 +236,7 @@ PREFER = {
     'bastuhanddukar': ['bastuhandduk-bast-sauna', 'badlakan-bast-sauna'],
     'bastutermometrar': ['bastutermometer-bast'],
     'sauna-ice': ['sauna-ice'],
+    'bastustavor-skopor': ['hink-och-skopa'],
 }
 try:
     home = open('index.html', encoding='utf-8').read()
@@ -245,7 +246,7 @@ try:
         new = pat.sub(lambda m: m.group(1) + E(src) + m.group(2) + E(alt) + m.group(3), home, count=1)
         return new
     for key, prefs in PREFER.items():
-        mine = [p for p in prods if p['cat'] == key and not p['acc'] and p.get('img')]
+        mine = [p for p in prods if (p['cat'] == key or ALSO.get(p['slug']) == key) and p.get('img')]
         pick = next((p for sl in prefs for p in mine if p['slug'] == sl), None) or (mine[0] if mine else None)
         if not pick:
             continue
