@@ -75,6 +75,7 @@ ADVICE = {
     'bastuhanddukar': '<p>Läs mer i guiden <a href="/bastubloggen/valja-bastuhandduk/">så väljer du bastuhandduk</a> och på sidan om <a href="/bastuhanddukar/">bastuhanddukar</a>.</p>',
     'bastukladder': '<p>Läs mer i guiden <a href="/bastubloggen/material-bastuklader/">vilket material som är bäst för bastukläder</a> och på sidan om <a href="/bastuklader/">bastukläder</a>.</p>',
     'bastutermometrar': '<p>Läs mer i guiderna <a href="/bastubloggen/valja-vattentermometer/">vattentermometer för kallbad</a> och <a href="/bastubloggen/hur-varm-ska-en-bastu-vara/">hur varm ska en bastu vara</a>.</p>',
+    'eteriska-oljor': '<p>Läs mer i guiderna <a href="/bastubloggen/dofter-i-bastun/">dofter i bastun</a> och <a href="/bastubloggen/eteriska-oljor-i-bastun/">eteriska oljor i bastun</a>. Använd doft sparsamt och rådfråga läkare vid graviditet, astma eller allergi.</p>',
     'sauna-ice': '<p>Mentol är en stark doft: börja med mycket lite. Läs <a href="/bastubloggen/vad-ar-sauna-ice/">vad Sauna Ice är</a> och <a href="/bastubloggen/sa-anvander-du-mentolkristaller-i-bastun/">så använder du mentolkristaller</a>. Är du gravid, allergisk mot mentol eller har astma, rådfråga läkare först.</p>',
 }
 TAIL_NOTE = {'bastutalt': 'Bastutält', 'bastumossor': 'Bastumössor', 'bastuhanddukar': 'Bastuhanddukar'}
@@ -186,6 +187,16 @@ for key, cat in CATEGORIES.items():
     if not mine:
         continue
     src = open(f, encoding='utf-8').read()
+    if key == 'eteriska-oljor':
+        # lägger Bast Sauna-doften i oljesidans produktgrid, efter de ordinarie produkterna
+        cards = ''.join(card(p) for p in mine)
+        blk = '<!--BS-OLJOR-START-->' + cards + '<!--BS-OLJOR-SLUT-->'
+        if '<!--BS-OLJOR-START-->' in src:
+            src = re.sub(r'<!--BS-OLJOR-START-->.*?<!--BS-OLJOR-SLUT-->', lambda m: blk, src, flags=re.S)
+        else:
+            src = src.replace('<!--PRODUKTER-SLUT-->', '<!--PRODUKTER-SLUT-->\n        ' + blk, 1)
+        open(f, 'w', encoding='utf-8').write(src)
+        continue
     if '<!--BS-START-->' not in src:
         print('OBS: markör saknas i', f)
         continue

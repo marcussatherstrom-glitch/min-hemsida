@@ -12,6 +12,7 @@ CATEGORIES = {
     'bastuhanddukar': dict(url='/bastuhanddukar/', name='Bastuhanddukar'),
     'bastukladder': dict(url='/bastuklader/', name='Bastukläder'),
     'bastutermometrar': dict(url='/bastutermometrar/', name='Bastutermometrar'),
+    'eteriska-oljor': dict(url='/eteriska-oljor/', name='Eteriska oljor'),
     'sauna-ice': dict(url='/sauna-ice/', name='Sauna Ice'),
 }
 TENT_RE = re.compile(r'^(naver|bjork|lov|stam|kub)(-|$)')
