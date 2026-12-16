@@ -228,6 +228,43 @@ for u in gone:
     print('Tog bort:', u)
 json.dump(urls, open('data/aktiva-produktsidor-bs.json', 'w'), indent=0)
 
+# --- startsidans kategorikort: produktbild i stället för illustration
+PREFER = {
+    'bastutalt': ['naver-talt', 'bjork-talt', 'lov-talt', 'naver-basic'],
+    'bastumossor': ['bastumossa-100-ull'],
+    'bastukladder': ['morgonrock-bast'],
+    'bastuhanddukar': ['bastuhandduk-bast-sauna', 'badlakan-bast-sauna'],
+    'bastutermometrar': ['bastutermometer-bast'],
+    'sauna-ice': ['sauna-ice'],
+}
+try:
+    home = open('index.html', encoding='utf-8').read()
+    changed = False
+    def set_card_img(home, url, src, alt):
+        pat = re.compile(r'(<a class="card cat-card" href="%s"><img class="media r-1x1" src=")[^"]*(" alt=")[^"]*(")' % re.escape(url))
+        new = pat.sub(lambda m: m.group(1) + E(src) + m.group(2) + E(alt) + m.group(3), home, count=1)
+        return new
+    for key, prefs in PREFER.items():
+        mine = [p for p in prods if p['cat'] == key and not p['acc'] and p.get('img')]
+        pick = next((p for sl in prefs for p in mine if p['slug'] == sl), None) or (mine[0] if mine else None)
+        if not pick:
+            continue
+        new = set_card_img(home, CATEGORIES[key]['url'], pick['img'], pick['name'])
+        if new != home:
+            home, changed = new, True
+    # eteriska oljor: Healthwell-bild från paketet
+    if os.path.exists('eteriska-oljor/index.html'):
+        pp = open('eteriska-oljor/index.html', encoding='utf-8').read()
+        m = re.search(r'<a class="card" href="/produkt/pure-bastupaket/"><img class="media[^"]*" src="([^"]+)"', pp)
+        if m:
+            new = set_card_img(home, '/eteriska-oljor/', m.group(1), 'Eteriska oljor för bastun')
+            if new != home:
+                home, changed = new, True
+    if changed:
+        open('index.html', 'w', encoding='utf-8').write(home)
+except Exception as ex:
+    print('OBS: kunde inte uppdatera startsidans kategoribilder:', ex)
+
 with open('data/lankrapport-bs.csv', 'w', encoding='utf-8-sig', newline='') as f:
     w = csv.writer(f, delimiter=';')
     w.writerow(['sida', 'produkt', 'variant', 'pris', 'lager', 'epi', 'lank', 'kontrollerad'])
