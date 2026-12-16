@@ -22,9 +22,16 @@ jobs:
         run: |
           python3 tools/sync_products.py
           python3 tools/build_products.py
+      - name: Hämta Bast Saunas feed och bygg Bastutält m.m.
+        env:
+          FEED_URL_BASTSAUNA: ${{ secrets.FEED_URL_BASTSAUNA }}
+        run: |
+          pip install pillow
+          python3 tools/sync_bastsauna.py
+          python3 tools/build_bastsauna.py
       - name: Spara ändringar
         run: |
           git config user.name "produktsynk"
           git config user.email "actions@users.noreply.github.com"
-          git add -A data produkt eteriska-oljor images
+          git add -A data produkt eteriska-oljor images bastutalt bastumossor bastuhanddukar sitemap.xml
           if git diff --cached --quiet; then echo "Inga ändringar"; else git commit -m "Uppdatera produkter från feeden"; git push; fi
