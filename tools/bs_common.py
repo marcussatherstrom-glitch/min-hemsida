@@ -10,6 +10,9 @@ CATEGORIES = {
     'bastutalt': dict(url='/bastutalt/', name='Bastutält'),
     'bastumossor': dict(url='/bastumossor/', name='Bastumössor'),
     'bastuhanddukar': dict(url='/bastuhanddukar/', name='Bastuhanddukar'),
+    'bastukladder': dict(url='/bastuklader/', name='Bastukläder'),
+    'bastutermometrar': dict(url='/bastutermometrar/', name='Bastutermometrar'),
+    'sauna-ice': dict(url='/sauna-ice/', name='Sauna Ice'),
 }
 TENT_RE = re.compile(r'^(naver|bjork|lov|stam|kub)(-|$)')
 SPARE_RE = re.compile(r'vaska|vaderskydd|kamin|golv|stenkorg|rep-|reserv|markspik|stormlin|metallhus|lagning|hink|skopa|handsk|matta|bank')
@@ -81,7 +84,8 @@ def group_products(items):
         cat, acc = classify(h, it.get('price', 0))
         if o and o.get('kategori', '').strip():
             cat = o['kategori'].strip()
-            acc = False
+            acc = cat.endswith('+')   # 'bastutalt+' = tillbehör
+            cat = cat.rstrip('+')
         if not cat:
             continue
         groups.setdefault(h, dict(handle=h, cat=cat, acc=acc, ov=o or {}, variants=[]))['variants'].append(dict(id=i, **it))

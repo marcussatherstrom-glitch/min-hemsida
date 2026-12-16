@@ -50,7 +50,7 @@ def jsonld(o):
     return '<script type="application/ld+json">' + json.dumps(o, ensure_ascii=False, separators=(',', ':')) + '</script>'
 
 
-prods = [p for p in group_products(snap['items']) if any(v.get('link') and v.get('price') for v in p['variants'])]
+prods = [p for p in group_products(snap['items']) if any(v.get('link') and v.get('price') for v in p['variants']) and any(v.get('image') or v.get('image_url') for v in p['variants'])]
 for p in prods:
     p['variants'] = [v for v in p['variants'] if v.get('link') and v.get('price')]
     p['in_stock'] = any(v['availability'] == 'in_stock' for v in p['variants'])
@@ -73,6 +73,9 @@ ADVICE = {
                   '<p>Ett vedeldat tält kräver försiktighet: följ tillverkarens anvisningar, se till att ventilationen fungerar och kolla om det råder eldningsförbud där du är.</p>'),
     'bastumossor': '<p>Läs mer om hur en bastumössa fungerar i guiden <a href="/bastubloggen/bastumossa-bastuhatt/">bastumössa och bastuhatt</a>.</p>',
     'bastuhanddukar': '<p>Läs mer i guiden <a href="/bastubloggen/valja-bastuhandduk/">så väljer du bastuhandduk</a> och på sidan om <a href="/bastuhanddukar/">bastuhanddukar</a>.</p>',
+    'bastukladder': '<p>Läs mer i guiden <a href="/bastubloggen/material-bastuklader/">vilket material som är bäst för bastukläder</a> och på sidan om <a href="/bastuklader/">bastukläder</a>.</p>',
+    'bastutermometrar': '<p>Läs mer i guiderna <a href="/bastubloggen/valja-vattentermometer/">vattentermometer för kallbad</a> och <a href="/bastubloggen/hur-varm-ska-en-bastu-vara/">hur varm ska en bastu vara</a>.</p>',
+    'sauna-ice': '<p>Mentol är en stark doft: börja med mycket lite. Läs <a href="/bastubloggen/vad-ar-sauna-ice/">vad Sauna Ice är</a> och <a href="/bastubloggen/sa-anvander-du-mentolkristaller-i-bastun/">så använder du mentolkristaller</a>. Är du gravid, allergisk mot mentol eller har astma, rådfråga läkare först.</p>',
 }
 TAIL_NOTE = {'bastutalt': 'Bastutält', 'bastumossor': 'Bastumössor', 'bastuhanddukar': 'Bastuhanddukar'}
 
